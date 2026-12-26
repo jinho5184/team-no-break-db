@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T08:04:00.003Z",
-  "lastEditor": "김진호",
+  "updatedAt": "2026-12-26T08:04:03.108Z",
+  "lastEditor": "팀원",
   "trips": [
     {
       "id": "id_my43djxs_hr7u",
@@ -34,20 +34,20 @@
       "members": [
         {
           "name": "최순호",
-          "status": "입금완료",
-          "paidAmount": 50000,
+          "status": "미입금",
+          "paidAmount": 0,
           "note": ""
         },
         {
           "name": "간성호",
-          "status": "입금완료",
-          "paidAmount": 50000,
+          "status": "미입금",
+          "paidAmount": 0,
           "note": ""
         },
         {
           "name": "김진호",
-          "status": "입금완료",
-          "paidAmount": 50000,
+          "status": "미입금",
+          "paidAmount": 0,
           "note": ""
         },
         {
@@ -66,7 +66,7 @@
       "capacity": 7,
       "status": "모집중",
       "memo": "",
-      "updatedAt": 1798272238589
+      "updatedAt": 1798272242689
     },
     {
       "id": "id_my43erat_4fpb",
