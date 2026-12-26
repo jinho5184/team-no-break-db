@@ -1,0 +1,227 @@
+{
+  "updatedAt": "2026-12-26T07:47:57.333Z",
+  "lastEditor": "김진호",
+  "trips": [
+    {
+      "id": "id_my43djxs_hr7u",
+      "members": [],
+      "date": "2027-01-02",
+      "time": "05:00",
+      "species": "쭈꾸미",
+      "fee": 100000,
+      "port": "인천 영흥도",
+      "boat": "전진호",
+      "capacity": 4,
+      "status": "모집중",
+      "memo": "",
+      "updatedAt": 1798269745455
+    },
+    {
+      "id": "id_my43e7xq_ia7z",
+      "members": [],
+      "date": "2027-09-11",
+      "time": "00:00",
+      "species": "쭈꾸미",
+      "fee": 100000,
+      "port": "인천 영흥도",
+      "boat": "전진호",
+      "capacity": 7,
+      "status": "모집중",
+      "memo": "",
+      "updatedAt": 1798269776558
+    },
+    {
+      "id": "id_my43erat_4fpb",
+      "members": [],
+      "date": "2027-09-18",
+      "time": "00:00",
+      "species": "쭈꾸미",
+      "fee": 100000,
+      "port": "인천 영흥도",
+      "boat": "전진호",
+      "capacity": 7,
+      "status": "모집중",
+      "memo": "",
+      "updatedAt": 1798269801653
+    }
+  ],
+  "deletedTripIds": [
+    "id_my42zxc3_xcbq",
+    "id_my42zxc4_ulx8"
+  ],
+  "crew": [
+    {
+      "id": "id_my436hp0_0x9s",
+      "name": "최순호",
+      "note": ""
+    },
+    {
+      "id": "id_my436oln_gurq",
+      "name": "간성호",
+      "note": ""
+    },
+    {
+      "id": "id_my436wdv_wyzb",
+      "name": "서영득",
+      "note": ""
+    },
+    {
+      "id": "id_my436ztx_w1y4",
+      "name": "김진호",
+      "note": ""
+    },
+    {
+      "id": "id_my4372nj_ouaq",
+      "name": "이민우",
+      "note": ""
+    },
+    {
+      "id": "id_my437fa6_d4ee",
+      "name": "송태헌",
+      "note": ""
+    }
+  ],
+  "species": [
+    {
+      "name": "참돔",
+      "color": "#F43F5E"
+    },
+    {
+      "name": "쭈꾸미",
+      "color": "#F97316"
+    },
+    {
+      "name": "갑오징어",
+      "color": "#EAB308"
+    },
+    {
+      "name": "문어",
+      "color": "#A855F7"
+    },
+    {
+      "name": "광어",
+      "color": "#22C55E"
+    },
+    {
+      "name": "한치",
+      "color": "#38BDF8"
+    },
+    {
+      "name": "무늬오징어",
+      "color": "#14B8A6"
+    },
+    {
+      "name": "우럭",
+      "color": "#64748B"
+    },
+    {
+      "name": "농어",
+      "color": "#3B82F6"
+    },
+    {
+      "name": "갈치",
+      "color": "#EC4899"
+    }
+  ],
+  "ports": [
+    {
+      "id": "id_my439yfa_u9sz",
+      "sea": "서해",
+      "name": "인천 영흥도",
+      "fav": true,
+      "memo": "쭈꾸미 참돔 광어"
+    },
+    {
+      "id": "p1",
+      "sea": "서해",
+      "name": "군산 비응항",
+      "fav": true,
+      "memo": "참돔 타이라바 / 쭈꾸미·갑오징어"
+    },
+    {
+      "id": "p2",
+      "sea": "서해",
+      "name": "화성 전곡항",
+      "fav": false,
+      "memo": "광어 다운샷 / 쭈꾸미 출조"
+    },
+    {
+      "id": "p3",
+      "sea": "서해",
+      "name": "보령 오천항",
+      "fav": false,
+      "memo": "인천 영흥도"
+    },
+    {
+      "id": "p4",
+      "sea": "서해",
+      "name": "태안 영목항",
+      "fav": false,
+      "memo": "광어·우럭·참돔"
+    },
+    {
+      "id": "p5",
+      "sea": "서해",
+      "name": "보령 대천항",
+      "fav": false,
+      "memo": "쭈꾸미·우럭·외연도권"
+    },
+    {
+      "id": "p6",
+      "sea": "서해",
+      "name": "인천 연안부두",
+      "fav": false,
+      "memo": "자월도·덕적도 참돔/광어"
+    },
+    {
+      "id": "p7",
+      "sea": "서해",
+      "name": "부안 격포항",
+      "fav": false,
+      "memo": "왕등도·위도 참돔/농어"
+    },
+    {
+      "id": "p8",
+      "sea": "남해",
+      "name": "여수 국동항",
+      "fav": false,
+      "memo": "문어·한치·갈치·무늬오징어"
+    },
+    {
+      "id": "p9",
+      "sea": "남해",
+      "name": "통영항",
+      "fav": false,
+      "memo": "한치 이카메탈·타이라바"
+    },
+    {
+      "id": "p10",
+      "sea": "남해",
+      "name": "사천 삼천포항",
+      "fav": false,
+      "memo": "돌문어·갑오징어"
+    },
+    {
+      "id": "p11",
+      "sea": "동해",
+      "name": "포항 영일만",
+      "fav": false,
+      "memo": "무늬오징어 팁런·한치"
+    },
+    {
+      "id": "p12",
+      "sea": "동해",
+      "name": "속초 외옹치항",
+      "fav": false,
+      "memo": "대구·가자미·무늬오징어"
+    }
+  ],
+  "settings": {
+    "tideMode": 7,
+    "tideOffset": 0,
+    "selectedPortId": "p1",
+    "bankName": "국민",
+    "bankAccount": "25050204123124",
+    "bankOwner": "김진호"
+  }
+}
