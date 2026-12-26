@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:52:04.533Z",
+  "updatedAt": "2026-12-26T08:52:06.989Z",
   "lastEditor": "김진호",
   "trips": [
     {
@@ -16,6 +16,12 @@
           "status": "미입금",
           "paidAmount": 0,
           "note": ""
+        },
+        {
+          "name": "서영득",
+          "status": "미입금",
+          "paidAmount": 0,
+          "note": ""
         }
       ],
       "date": "2027-09-01",
@@ -27,7 +33,7 @@
       "capacity": 4,
       "status": "모집중",
       "memo": "",
-      "updatedAt": 1798275123125
+      "updatedAt": 1798275125564
     },
     {
       "id": "id_my43e7xq_ia7z",
