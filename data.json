@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:52:45.902Z",
+  "updatedAt": "2026-12-26T08:52:59.316Z",
   "lastEditor": "김진호",
   "trips": [
     {
@@ -222,6 +222,11 @@
     {
       "id": "id_my437fa6_d4ee",
       "name": "송태헌",
+      "note": ""
+    },
+    {
+      "id": "id_my46lzm6_6nzn",
+      "name": "임규호",
       "note": ""
     }
   ],
