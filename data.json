@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:52:23.168Z",
+  "updatedAt": "2026-12-26T08:52:27.060Z",
   "lastEditor": "김진호",
   "trips": [
     {
@@ -67,6 +67,12 @@
           "status": "미입금",
           "paidAmount": 0,
           "note": ""
+        },
+        {
+          "name": "이민우",
+          "status": "미입금",
+          "paidAmount": 0,
+          "note": ""
         }
       ],
       "date": "2027-09-11",
@@ -78,7 +84,7 @@
       "capacity": 7,
       "status": "모집중",
       "memo": "",
-      "updatedAt": 1798275141678
+      "updatedAt": 1798275145553
     },
     {
       "id": "id_my43erat_4fpb",
