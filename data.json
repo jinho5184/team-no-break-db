@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:52:19.584Z",
+  "updatedAt": "2026-12-26T08:52:23.168Z",
   "lastEditor": "김진호",
   "trips": [
     {
@@ -55,6 +55,18 @@
           "status": "미입금",
           "paidAmount": 0,
           "note": ""
+        },
+        {
+          "name": "김진호",
+          "status": "미입금",
+          "paidAmount": 0,
+          "note": ""
+        },
+        {
+          "name": "송태헌",
+          "status": "미입금",
+          "paidAmount": 0,
+          "note": ""
         }
       ],
       "date": "2027-09-11",
@@ -66,7 +78,7 @@
       "capacity": 7,
       "status": "모집중",
       "memo": "",
-      "updatedAt": 1798275138163
+      "updatedAt": 1798275141678
     },
     {
       "id": "id_my43erat_4fpb",
