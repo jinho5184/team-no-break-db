@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T07:50:09.729Z",
+  "updatedAt": "2026-12-26T07:53:03.208Z",
   "lastEditor": "김진호",
   "trips": [
     {
@@ -56,6 +56,20 @@
       "status": "모집중",
       "memo": "",
       "updatedAt": 1798269801653
+    },
+    {
+      "id": "id_my44gwu9_xfh9",
+      "members": [],
+      "date": "2027-10-10",
+      "time": "00:00",
+      "species": "쭈꾸미",
+      "fee": 100000,
+      "port": "인천 영흥도",
+      "boat": "전진호",
+      "capacity": 7,
+      "status": "모집중",
+      "memo": "",
+      "updatedAt": 1798271581760
     }
   ],
   "deletedTripIds": [
