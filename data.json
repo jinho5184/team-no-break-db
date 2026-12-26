@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:53:12.933Z",
+  "updatedAt": "2026-12-26T08:53:15.906Z",
   "lastEditor": "김진호",
   "trips": [
     {
@@ -187,6 +187,12 @@
           "status": "미입금",
           "paidAmount": 0,
           "note": ""
+        },
+        {
+          "name": "임규호",
+          "status": "미입금",
+          "paidAmount": 0,
+          "note": ""
         }
       ],
       "date": "2027-10-10",
@@ -198,7 +204,7 @@
       "capacity": 7,
       "status": "모집중",
       "memo": "",
-      "updatedAt": 1798275164487
+      "updatedAt": 1798275194459
     }
   ],
   "deletedTripIds": [
