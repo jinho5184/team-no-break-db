@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T07:53:46.110Z",
+  "updatedAt": "2026-12-26T07:53:49.183Z",
   "lastEditor": "김진호",
   "trips": [
     {
@@ -126,7 +126,7 @@
       "capacity": 7,
       "status": "모집중",
       "memo": "",
-      "updatedAt": 1798271625760
+      "updatedAt": 1798271627794
     }
   ],
   "deletedTripIds": [
