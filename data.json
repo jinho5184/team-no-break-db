@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:51:26.207Z",
+  "updatedAt": "2026-12-26T08:51:31.253Z",
   "lastEditor": "김진호",
   "trips": [
     {
@@ -13,7 +13,7 @@
         },
         {
           "name": "김진호",
-          "status": "미입금",
+          "status": "입금완료",
           "paidAmount": 0,
           "note": ""
         }
@@ -27,7 +27,7 @@
       "capacity": 4,
       "status": "모집중",
       "memo": "",
-      "updatedAt": 1798275082884
+      "updatedAt": 1798275088717
     },
     {
       "id": "id_my43e7xq_ia7z",
@@ -40,7 +40,7 @@
         },
         {
           "name": "간성호",
-          "status": "미입금",
+          "status": "입금완료",
           "paidAmount": 0,
           "note": ""
         },
@@ -52,7 +52,7 @@
         },
         {
           "name": "송태헌",
-          "status": "미입금",
+          "status": "입금완료",
           "paidAmount": 50000,
           "note": ""
         }
@@ -66,32 +66,32 @@
       "capacity": 7,
       "status": "모집중",
       "memo": "",
-      "updatedAt": 1798275085764
+      "updatedAt": 1798275088466
     },
     {
       "id": "id_my43erat_4fpb",
       "members": [
         {
           "name": "최순호",
-          "status": "미입금",
+          "status": "입금완료",
           "paidAmount": 0,
           "note": ""
         },
         {
           "name": "김진호",
-          "status": "미입금",
+          "status": "입금완료",
           "paidAmount": 0,
           "note": ""
         },
         {
           "name": "송태헌",
-          "status": "미입금",
+          "status": "입금완료",
           "paidAmount": 0,
           "note": ""
         },
         {
           "name": "간성호",
-          "status": "미입금",
+          "status": "입금완료",
           "paidAmount": 0,
           "note": ""
         }
@@ -105,32 +105,32 @@
       "capacity": 7,
       "status": "모집중",
       "memo": "",
-      "updatedAt": 1798272929820
+      "updatedAt": 1798275089084
     },
     {
       "id": "id_my44gwu9_xfh9",
       "members": [
         {
           "name": "최순호",
-          "status": "미입금",
+          "status": "입금완료",
           "paidAmount": 0,
           "note": ""
         },
         {
           "name": "간성호",
-          "status": "미입금",
+          "status": "입금완료",
           "paidAmount": 0,
           "note": ""
         },
         {
           "name": "김진호",
-          "status": "미입금",
+          "status": "입금완료",
           "paidAmount": 0,
           "note": ""
         },
         {
           "name": "송태헌",
-          "status": "미입금",
+          "status": "입금완료",
           "paidAmount": 0,
           "note": ""
         }
@@ -144,7 +144,7 @@
       "capacity": 7,
       "status": "모집중",
       "memo": "",
-      "updatedAt": 1798272202052
+      "updatedAt": 1798275089841
     }
   ],
   "deletedTripIds": [
