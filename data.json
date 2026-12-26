@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:52:06.989Z",
+  "updatedAt": "2026-12-26T08:52:17.025Z",
   "lastEditor": "김진호",
   "trips": [
     {
@@ -37,7 +37,20 @@
     },
     {
       "id": "id_my43e7xq_ia7z",
-      "members": [],
+      "members": [
+        {
+          "name": "최순호",
+          "status": "미입금",
+          "paidAmount": 0,
+          "note": ""
+        },
+        {
+          "name": "서영득",
+          "status": "미입금",
+          "paidAmount": 0,
+          "note": ""
+        }
+      ],
       "date": "2027-09-11",
       "time": "00:00",
       "species": "쭈꾸미",
@@ -47,7 +60,7 @@
       "capacity": 7,
       "status": "모집중",
       "memo": "",
-      "updatedAt": 1798275104864
+      "updatedAt": 1798275136661
     },
     {
       "id": "id_my43erat_4fpb",
