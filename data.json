@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T08:05:11.076Z",
-  "lastEditor": "팀원",
+  "updatedAt": "2026-12-26T08:15:28.549Z",
+  "lastEditor": "김진호",
   "trips": [
     {
       "id": "id_my43djxs_hr7u",
@@ -88,6 +88,12 @@
           "status": "미입금",
           "paidAmount": 0,
           "note": ""
+        },
+        {
+          "name": "간성호",
+          "status": "미입금",
+          "paidAmount": 0,
+          "note": ""
         }
       ],
       "date": "2027-09-18",
@@ -99,7 +105,7 @@
       "capacity": 7,
       "status": "모집중",
       "memo": "",
-      "updatedAt": 1798272309658
+      "updatedAt": 1798272927120
     },
     {
       "id": "id_my44gwu9_xfh9",
