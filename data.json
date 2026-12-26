@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T08:03:04.445Z",
-  "lastEditor": "팀원",
+  "updatedAt": "2026-12-26T08:03:10.242Z",
+  "lastEditor": "김진호",
   "trips": [
     {
       "id": "id_my43djxs_hr7u",
@@ -18,8 +18,8 @@
           "note": ""
         }
       ],
-      "date": "2027-01-02",
-      "time": "05:00",
+      "date": "2027-09-01",
+      "time": "00:00",
       "species": "쭈꾸미",
       "fee": 100000,
       "port": "인천 영흥도",
@@ -27,7 +27,7 @@
       "capacity": 4,
       "status": "모집중",
       "memo": "",
-      "updatedAt": 1798271408338
+      "updatedAt": 1798272188842
     },
     {
       "id": "id_my43e7xq_ia7z",
