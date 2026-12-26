@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:05:08.092Z",
+  "updatedAt": "2026-12-26T08:05:11.076Z",
   "lastEditor": "팀원",
   "trips": [
     {
@@ -82,6 +82,12 @@
           "status": "미입금",
           "paidAmount": 0,
           "note": ""
+        },
+        {
+          "name": "송태헌",
+          "status": "미입금",
+          "paidAmount": 0,
+          "note": ""
         }
       ],
       "date": "2027-09-18",
@@ -93,7 +99,7 @@
       "capacity": 7,
       "status": "모집중",
       "memo": "",
-      "updatedAt": 1798272306700
+      "updatedAt": 1798272309658
     },
     {
       "id": "id_my44gwu9_xfh9",
