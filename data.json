@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T08:04:43.115Z",
-  "lastEditor": "김진호",
+  "updatedAt": "2026-12-26T08:04:59.112Z",
+  "lastEditor": "팀원",
   "trips": [
     {
       "id": "id_my43djxs_hr7u",
@@ -85,8 +85,8 @@
         },
         {
           "name": "송태헌",
-          "status": "미입금",
-          "paidAmount": 0,
+          "status": "예약금",
+          "paidAmount": 50000,
           "note": ""
         }
       ],
@@ -99,7 +99,7 @@
       "capacity": 7,
       "status": "모집중",
       "memo": "",
-      "updatedAt": 1798272281643
+      "updatedAt": 1798272297720
     },
     {
       "id": "id_my44gwu9_xfh9",
