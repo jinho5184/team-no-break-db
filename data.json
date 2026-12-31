@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T21:52:15.044Z",
+  "updatedAt": "2026-12-31T21:52:25.181Z",
   "lastEditor": "김진호",
   "trips": [
     {
@@ -135,13 +135,13 @@
       "date": "2027-09-25",
       "time": "00:00",
       "species": "쭈꾸미",
-      "fee": 100000,
+      "fee": 110000,
       "port": "인천 영흥도",
       "boat": "전진호",
       "capacity": 7,
       "status": "예약확정",
       "memo": "",
-      "updatedAt": 1798753542955
+      "updatedAt": 1798753943762
     },
     {
       "id": "id_my44gwu9_xfh9",
