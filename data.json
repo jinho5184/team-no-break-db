@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T21:45:23.396Z",
+  "updatedAt": "2026-12-31T21:45:34.761Z",
   "lastEditor": "김진호",
   "trips": [
     {
@@ -88,9 +88,9 @@
       "port": "인천 영흥도",
       "boat": "전진호",
       "capacity": 7,
-      "status": "모집중",
+      "status": "예약확정",
       "memo": "",
-      "updatedAt": 1798275187911
+      "updatedAt": 1798753533337
     },
     {
       "id": "id_my43erat_4fpb",
