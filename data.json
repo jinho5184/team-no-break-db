@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T22:20:09.806Z",
+  "updatedAt": "2026-12-31T22:39:05.327Z",
   "lastEditor": "김진호",
   "trips": [
     {
@@ -130,6 +130,12 @@
           "status": "미입금",
           "paidAmount": 0,
           "note": ""
+        },
+        {
+          "name": "박광수",
+          "status": "미입금",
+          "paidAmount": 0,
+          "note": ""
         }
       ],
       "date": "2027-09-25",
@@ -141,7 +147,7 @@
       "capacity": 7,
       "status": "예약확정",
       "memo": "",
-      "updatedAt": 1798754591847
+      "updatedAt": 1798756743876
     },
     {
       "id": "id_my44gwu9_xfh9",
@@ -239,6 +245,11 @@
     {
       "id": "id_my46lzm6_6nzn",
       "name": "임규호",
+      "note": ""
+    },
+    {
+      "id": "id_myc5bmbu_pz85",
+      "name": "박광수",
       "note": ""
     }
   ],
