@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T21:45:54.420Z",
+  "updatedAt": "2026-12-31T21:46:00.055Z",
   "lastEditor": "김진호",
   "trips": [
     {
@@ -196,9 +196,9 @@
       "port": "인천 영흥도",
       "boat": "전진호",
       "capacity": 7,
-      "status": "모집중",
+      "status": "예약확정",
       "memo": "",
-      "updatedAt": 1798753552596
+      "updatedAt": 1798753558540
     }
   ],
   "deletedTripIds": [
