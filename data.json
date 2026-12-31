@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T22:00:29.228Z",
+  "updatedAt": "2026-12-31T22:03:06.415Z",
   "lastEditor": "김진호",
   "trips": [
     {
@@ -7,7 +7,7 @@
       "members": [
         {
           "name": "김진호",
-          "status": "미입금",
+          "status": "입금완료",
           "paidAmount": 0,
           "note": ""
         },
@@ -33,7 +33,7 @@
       "capacity": 4,
       "status": "예약확정",
       "memo": "",
-      "updatedAt": 1798753916961
+      "updatedAt": 1798754584964
     },
     {
       "id": "id_my43e7xq_ia7z",
