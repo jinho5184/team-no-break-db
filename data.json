@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T22:20:01.307Z",
+  "updatedAt": "2026-12-31T22:20:09.806Z",
   "lastEditor": "김진호",
   "trips": [
     {
@@ -191,14 +191,14 @@
       ],
       "date": "2027-10-10",
       "time": "00:00",
-      "species": "쭈꾸미",
+      "species": "주꾸미/갑오징어",
       "fee": 110000,
       "port": "인천 영흥도",
       "boat": "전진호",
       "capacity": 7,
       "status": "예약확정",
       "memo": "",
-      "updatedAt": 1798754594721
+      "updatedAt": 1798755608380
     }
   ],
   "deletedTripIds": [
