@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T22:39:05.327Z",
+  "updatedAt": "2026-12-31T22:49:29.972Z",
   "lastEditor": "김진호",
   "trips": [
     {
@@ -250,6 +250,11 @@
     {
       "id": "id_myc5bmbu_pz85",
       "name": "박광수",
+      "note": ""
+    },
+    {
+      "id": "id_myc5p0cu_zyii",
+      "name": "임동범",
       "note": ""
     }
   ],
